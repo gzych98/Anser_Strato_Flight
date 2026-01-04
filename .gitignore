@@ -1,0 +1,21 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Arduino build artifacts / temp
+*.elf
+*.hex
+*.bin
+*.map
+*.d
+*.o
+*.a
+
+# Logs / data
+*.log
+datalog.csv
+# data/
+logs/
