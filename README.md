@@ -1,4 +1,4 @@
-# Mobilna stacja meteorologiczna (RS POLSA)
+# Mobilna stacja meteorologiczna (RS POLSA) 
 
 Repozytorium zawiera firmware na płytkę `Arduino UNO R4` (hardware V1) oraz notatki projektowe do mobilnej stacji pomiarowej dla lotu stratosferycznego.
 
@@ -11,6 +11,7 @@ Repozytorium zawiera firmware na płytkę `Arduino UNO R4` (hardware V1) oraz no
     - [Czujniki i moduły (flight 12-2025)](#czujniki-i-moduły-flight-12-2025)
     - [Biblioteki (Arduino)](#biblioteki-arduino)
     - [Podłączenia (skrót)](#podłączenia-skrót)
+  - [Licencja](#licencja)
   - [Szybki start (Arduino IDE)](#szybki-start-arduino-ide)
 
 
